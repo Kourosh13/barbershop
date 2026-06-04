@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Westwood Classic Barbers — premium haircuts, skin fades, and beard trims in Los Angeles.">
+  <title>Westwood Classic Barbers | Sharp Cuts. Clean Fades.</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Premium typography: Fraunces (editorial serif) + Outfit (modern sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Subtle film grain overlay for depth (purely decorative) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ========== STICKY NAVIGATION ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark" aria-hidden="true">WC</span>
+        <span class="nav__logo-text">
+          <span class="nav__logo-name">Westwood Classic</span>
+          <span class="nav__logo-tag">Barbers</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <div class="nav__backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#services" class="nav__link" data-nav>Services</a></li>
+        <li><a href="#why-us" class="nav__link" data-nav>Why Us</a></li>
+        <li><a href="#gallery" class="nav__link" data-nav>Gallery</a></li>
+        <li><a href="#reviews" class="nav__link" data-nav>Reviews</a></li>
+        <li><a href="#contact" class="nav__link" data-nav>Contact</a></li>
+        <li><a href="#contact" class="btn btn--nav btn-book">
+          <span>Book Now</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="hero__eyebrow hero-animate" style="--i: 0">
+            <span class="hero__eyebrow-line"></span>
+            Est. Westwood · Los Angeles
+          </p>
+          <h1 class="hero__title hero-animate" style="--i: 1">
+            Westwood Classic <em>Barbers</em>
+          </h1>
+          <p class="hero__headline hero-animate" style="--i: 2">
+            Sharp Cuts. Clean Fades. Classic Service.
+          </p>
+          <p class="hero__subheadline hero-animate" style="--i: 3">
+            Premium barbershop services in Westwood for students, professionals, and locals.
+          </p>
+          <div class="hero__actions hero-animate" style="--i: 4">
+            <button type="button" class="btn btn--primary btn-book">
+              <span>Book an Appointment</span>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 5l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a href="#services" class="btn btn--ghost">View Services</a>
+          </div>
+        </div>
+
+        <!-- Decorative hero panel — reads like a real shop photo area -->
+        <div class="hero__panel hero-animate" style="--i: 2" aria-hidden="true">
+          <div class="hero__panel-frame">
+            <div class="hero__panel-image"></div>
+            <div class="hero__panel-badge">
+              <span class="hero__panel-badge-label">Walk-ins</span>
+              <span class="hero__panel-badge-value">Welcome</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Explore</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Trust bar — social proof strip common on premium local sites -->
+    <div class="trust-bar">
+      <div class="container trust-bar__inner">
+        <div class="trust-bar__item">
+          <span class="trust-bar__value">4.9</span>
+          <span class="trust-bar__label">Avg. rating</span>
+        </div>
+        <div class="trust-bar__divider" aria-hidden="true"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__value">10+</span>
+          <span class="trust-bar__label">Years experience</span>
+        </div>
+        <div class="trust-bar__divider" aria-hidden="true"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__value">Westwood</span>
+          <span class="trust-bar__label">Boulevard location</span>
+        </div>
+        <div class="trust-bar__divider" aria-hidden="true"></div>
+        <div class="trust-bar__item">
+          <span class="trust-bar__value">Same-day</span>
+          <span class="trust-bar__label">Booking available</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== SERVICES / PRICING ========== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow">Services & Pricing</p>
+          <h2 class="section__title">Crafted at the Chair</h2>
+          <p class="section__subtitle">Transparent pricing. Professional results. Every visit.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__label">Essential</span>
+              <span class="service-card__duration">~30 min</span>
+            </div>
+            <h3 class="service-card__title">Classic Haircut</h3>
+            <p class="service-card__price"><span class="service-card__currency">$</span>35</p>
+            <p class="service-card__desc">
+              Scissor and clipper work tailored to your style — clean lines, natural finish, and a sharp look that lasts.
+            </p>
+            <button type="button" class="service-card__cta btn-book">Book this service</button>
+          </article>
+
+          <article class="service-card service-card--featured reveal">
+            <div class="service-card__ribbon">Most Popular</div>
+            <div class="service-card__top">
+              <span class="service-card__label">Signature</span>
+              <span class="service-card__duration">~45 min</span>
+            </div>
+            <h3 class="service-card__title">Skin Fade</h3>
+            <p class="service-card__price"><span class="service-card__currency">$</span>45</p>
+            <p class="service-card__desc">
+              Seamless low-to-high fade with crisp blending. Our specialty for students and professionals who want a sharp edge.
+            </p>
+            <button type="button" class="service-card__cta btn-book">Book this service</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__label">Grooming</span>
+              <span class="service-card__duration">~20 min</span>
+            </div>
+            <h3 class="service-card__title">Beard Trim</h3>
+            <p class="service-card__price"><span class="service-card__currency">$</span>20</p>
+            <p class="service-card__desc">
+              Shape, line, and detail for your beard. Hot towel finish and precise cheek and neck lines included.
+            </p>
+            <button type="button" class="service-card__cta btn-book">Book this service</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__label">Complete</span>
+              <span class="service-card__duration">~60 min</span>
+            </div>
+            <h3 class="service-card__title">Haircut + Beard</h3>
+            <p class="service-card__price"><span class="service-card__currency">$</span>60</p>
+            <p class="service-card__desc">
+              Full service package — haircut and beard groomed in one visit. The go-to for a complete, polished look.
+            </p>
+            <button type="button" class="service-card__cta btn-book">Book this service</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="section why-us" id="why-us">
+      <div class="container">
+        <div class="why-us__layout">
+          <div class="why-us__intro reveal">
+            <p class="section__eyebrow">Why Westwood Classic</p>
+            <h2 class="section__title">The Standard in Westwood</h2>
+            <p class="section__subtitle">
+              A modern shop with old-school standards — where every cut is done with care, consistency, and respect for your time.
+            </p>
+            <a href="#contact" class="btn btn--outline">Get Directions</a>
+          </div>
+
+          <ul class="why-us__list">
+            <li class="why-us__item reveal">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7L12 16.8 5.7 21l2.3-7-6-4.6h7.6L12 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3>Experienced Barbers</h3>
+                <p>Skilled hands behind every chair — fades, tapers, and classic cuts done right.</p>
+              </div>
+            </li>
+            <li class="why-us__item reveal">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M3 10h18" stroke="currentColor" stroke-width="1.2"/></svg>
+              </div>
+              <div>
+                <h3>Clean Modern Shop</h3>
+                <p>Bright, welcoming space with sanitized stations and a professional atmosphere.</p>
+              </div>
+            </li>
+            <li class="why-us__item reveal">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>Walk-ins Welcome</h3>
+                <p>No appointment? Stop by when you can — we'll do our best to get you in.</p>
+              </div>
+            </li>
+            <li class="why-us__item reveal">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M8 2v4M16 2v4M4 10h16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>Easy Booking</h3>
+                <p>Book online or by phone in minutes. Quick, simple, no hassle.</p>
+              </div>
+            </li>
+            <li class="why-us__item reveal">
+              <div class="why-us__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M6 18c0-3.3 2.7-8 6-8s6 4.7 6 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.2"/></svg>
+              </div>
+              <div>
+                <h3>Fades, Tapers & Beard Work</h3>
+                <p>From skin fades to sharp lineups — we're known for detail and consistency.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Our Work</p>
+          <h2 class="section__title">The Gallery</h2>
+          <p class="section__subtitle">Cuts, lineups, and the shop — a glimpse of what we deliver daily.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--large reveal">
+            <div class="gallery__placeholder gallery__placeholder--fade">
+              <span>Fade Haircut</span>
+            </div>
+            <figcaption><span>01</span> Skin fade</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__placeholder gallery__placeholder--taper">
+              <span>Taper</span>
+            </div>
+            <figcaption><span>02</span> Clean taper</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__placeholder gallery__placeholder--beard">
+              <span>Beard Lineup</span>
+            </div>
+            <figcaption><span>03</span> Beard lineup</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__placeholder gallery__placeholder--interior">
+              <span>Shop Interior</span>
+            </div>
+            <figcaption><span>04</span> Shop interior</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide reveal">
+            <div class="gallery__placeholder gallery__placeholder--before">
+              <span>Before / After</span>
+            </div>
+            <figcaption><span>05</span> Before & after</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__placeholder gallery__placeholder--tools">
+              <span>Barber Tools</span>
+            </div>
+            <figcaption><span>06</span> Barber tools</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="section__eyebrow">Client Feedback</p>
+          <h2 class="section__title">Trusted by Locals</h2>
+          <div class="reviews__aggregate">
+            <span class="reviews__score">4.9</span>
+            <span class="reviews__stars" aria-hidden="true">★★★★★</span>
+            <span class="reviews__count">Based on 120+ reviews</span>
+          </div>
+        </header>
+
+        <div class="reviews__grid">
+          <blockquote class="review-card reveal">
+            <span class="review-card__quote" aria-hidden="true">"</span>
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-card__text">Best fade I've gotten in Westwood.</p>
+            <footer class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">MT</div>
+              <div>
+                <cite>Marcus T.</cite>
+                <span class="review-card__meta">UCLA student</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card review-card--highlight reveal">
+            <span class="review-card__quote" aria-hidden="true">"</span>
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-card__text">Clean shop, fast service, and great attention to detail.</p>
+            <footer class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">DR</div>
+              <div>
+                <cite>Daniel R.</cite>
+                <span class="review-card__meta">Local professional</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <span class="review-card__quote" aria-hidden="true">"</span>
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-card__text">Easy to book and the haircut came out exactly how I wanted.</p>
+            <footer class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">JL</div>
+              <div>
+                <cite>James L.</cite>
+                <span class="review-card__meta">Regular client</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOCATION / CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__layout">
+          <header class="contact__intro reveal">
+            <p class="section__eyebrow">Visit Us</p>
+            <h2 class="section__title">Location & Hours</h2>
+            <p class="section__subtitle">
+              On Westwood Blvd, minutes from UCLA. Park on the street or in the lot behind the shop.
+            </p>
+          </header>
+
+          <div class="contact__grid reveal">
+            <div class="contact__map" aria-label="Map placeholder">
+              <div class="contact__map-pin">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                <span>1728 Westwood Blvd</span>
+              </div>
+            </div>
+
+            <div class="contact__card">
+              <div class="contact__block">
+                <h3>Address</h3>
+                <address>
+                  1728 Westwood Blvd<br>
+                  Los Angeles, CA 90024
+                </address>
+              </div>
+
+              <div class="contact__block">
+                <h3>Phone</h3>
+                <a href="tel:+13105550198" class="contact__phone">(310) 555-0198</a>
+              </div>
+
+              <div class="contact__block">
+                <h3>Hours</h3>
+                <dl class="contact__hours">
+                  <div><dt>Monday – Friday</dt><dd>10 AM – 7 PM</dd></div>
+                  <div><dt>Saturday</dt><dd>9 AM – 6 PM</dd></div>
+                  <div class="contact__hours-row--closed"><dt>Sunday</dt><dd>Closed</dd></div>
+                </dl>
+              </div>
+
+              <a href="tel:+13105550198" class="btn btn--primary btn--full">
+                <span>Call to Book</span>
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 6.5c0 4 3.5 7.5 7.5 7.5l1.5-2.5 2.5.5c.5 2 2 3.5 4 4-1 3-4 5-8 5C5 21 2 14 2 9c0-4 2-7 5-8l.5 2.5L4 6.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__name">Westwood Classic Barbers</p>
+          <p class="footer__slogan">Sharp cuts. Classic service. Westwood pride.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <nav class="footer__social" aria-label="Social media">
+          <a href="#" class="footer__social-link">Instagram</a>
+          <a href="#" class="footer__social-link">TikTok</a>
+          <a href="#" class="footer__social-link">Google Reviews</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year"></span> Westwood Classic Barbers. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
